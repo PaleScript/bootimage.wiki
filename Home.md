@@ -80,7 +80,7 @@ bootimage run
 ```
 And boom, You're os is running perfectly fine.
 
-# Create your os in typescript
+# Create your os in TS
 You can create your os in typescript but there is slight changes that you have to create.
 
 in bootimage.json update the main to point to the main.ts file or whatever you want to call it, but make sure it ends with .ts
