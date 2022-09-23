@@ -2,6 +2,7 @@
 [Bootimage](#bootimage)
   * [Installation](#installation)
   * [Start creating your os](#create-your-os)
+  * [Post-Run](post-run)
 
 # Bootimage
 A Console-based os created with nodejs.
