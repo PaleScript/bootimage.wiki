@@ -2,6 +2,7 @@
 [Bootimage](#bootimage)
   * [Installation](#installation)
   * [Start creating your os](#create-your-os)
+  * [Work with creating your os in typescript](#create-your-os-in-ts)
   * [Input Manager](input-manager)
   * [Post-Run](post-run)
 
@@ -37,7 +38,13 @@ lets first check out the bootimage.json which what is needed to edit
 ```
 Here is the default bootimage.json file  
 All you need is to edit the "main" and the "name" to start working on the project  
-"main" will point to the src directory if empty, add a file and makesure its pointed to the right file.  
+"main" will point to the src directory if empty, add a file and makesure its pointed to the right file.
+
+{
+   "name": "example-os",
+   "version": "1.0.0",
+   "main": "main.js",
+}
 
 To Create your os start by importing the module
 ```js
@@ -72,3 +79,28 @@ and run your project by running
 bootimage run
 ```
 And boom, You're os is running perfectly fine.
+
+# Create your os in typescript
+You can create your os in typescript but there is slight changes that you have to create.
+
+in bootimage.json update the main to point to the main.ts file or whatever you want to call it, but make sure it ends with .ts
+```json
+{
+   "name": "example-os",
+   "version": "1.0.0",
+   "main": "main.ts",
+}
+```
+
+now create the main file with the same name set in the bootimage.json main in the src.  
+Once you have created that file you gonna have to export a default class that extends bootimage
+```ts
+import { Bootimage } from "bootimage";
+
+export default class myOS extends Bootimage {
+
+}
+```
+
+Override the run method and log out something to the os and boom everything works.
+
