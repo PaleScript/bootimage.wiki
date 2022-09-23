@@ -2,6 +2,7 @@
 [Bootimage](#bootimage)
   * [Installation](#installation)
   * [Start creating your os](#create-your-os)
+  * [Input Manager](input-manager)
   * [Post-Run](post-run)
 
 # Bootimage
