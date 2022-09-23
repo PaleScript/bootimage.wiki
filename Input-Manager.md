@@ -9,6 +9,11 @@ postrun() {
    this.createInputManager();
 }
 ```
+or in ts
+```ts
+override postrun() {
+   this.createInputManager();
+```
 This will create the input manager but the user wont be getting anything.
 override the function "runInputManager" and make question something to the user.
 ```js
